@@ -1,0 +1,5 @@
+Voca 1.3.0 (107) · macOS 14.0+ · arm64 and x86_64
+Release artifact: Developer ID signed and notarized universal DMG.
+Use the DMG asset, not the automatically generated source archive.
+The legacy Xcode project in this repository does not build this binary.
+SHA256: 50592f99c0ce131350ae3da358bfc3904da3e6f4a36da307fd8bbea6b553ed0e
